@@ -1,4 +1,4 @@
-The Run Database description is here:
+The description of the Run Database is here:
 
 [https://github.com/centrofermi/e3pipe/wiki/The-Run-Database](https://github.com/centrofermi/e3pipe/wiki/The-Run-Database)
 

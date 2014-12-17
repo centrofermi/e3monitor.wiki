@@ -1,0 +1,8 @@
+The Run Database description is here:
+
+[https://github.com/centrofermi/e3pipe/wiki/The-Run-Database](https://github.com/centrofermi/e3pipe/wiki/The-Run-Database)
+
+
+Methods of accessing if (for developers) are at:
+
+[http://dev.mysql.com/doc/connector-python/en/connector-python-example-cursor-select.html](http://dev.mysql.com/doc/connector-python/en/connector-python-example-cursor-select.html)

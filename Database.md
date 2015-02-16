@@ -11,5 +11,6 @@ Methods for accessing the db (for developers) are at:
     
 Queries:
     
-    SELECT * FROM runs WHERE station_name = "FRAS-03" AND processing_status_code=0 ORDER BY last_update DESC LIMIT 1;
+    SELECT * FROM runs WHERE station_name = "FRAS-03" AND 
+            processing_status_code=0 ORDER BY last_update DESC LIMIT 1;
     SELECT * FROM runs WHERE station_name = "FRAS-03" ORDER BY last_update DESC LIMIT 1;

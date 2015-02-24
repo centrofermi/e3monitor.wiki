@@ -14,3 +14,5 @@ Queries:
     SELECT * FROM runs WHERE station_name = "FRAS-03" AND 
             processing_status_code=0 ORDER BY last_update DESC LIMIT 1;
     SELECT * FROM runs WHERE station_name = "FRAS-03" ORDER BY last_update DESC LIMIT 1;
+
+    SELECT COUNT(*) FROM runs WHERE station_name = 'CAGL-01' AND transfer_timestamp BETWEEN '2015-02-24 00:00:00' AND '2015-02-24 23:59:59' ORDER BY last_update;

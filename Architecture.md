@@ -1,0 +1,1 @@
+![Architecture](https://github.com/centrofermi/e3monitor/blob/master/architecture.png)

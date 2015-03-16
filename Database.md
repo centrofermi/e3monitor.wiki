@@ -9,7 +9,7 @@ Methods for accessing the db (for developers) are at:
     SHOW TABLES;
     SHOW COLUMNS from runs;
     
-Queries:
+## Queries:
     
     SELECT * FROM runs WHERE station_name = "FRAS-03" AND 
         processing_status_code=0 ORDER BY last_update DESC LIMIT 1;
@@ -19,8 +19,20 @@ Queries:
         WHERE station_name = 'CAGL-01' 
         AND transfer_timestamp BETWEEN '2015-02-24 00:00:00' AND '2015-02-24 23:59:59';
 
-Summary queries:
+## Summary queries:
 
 Number of runs:
 
     SELECT COUNT(*) from runs;
+
+Number of runs since start of Run1:
+
+    SELECT station_name, COUNT(*) from runs WHERE run_date >= '2015-02-23' GROUP BY station_name;
+
+Number of good tracks:
+
+    SELECT SUM(num_track_events) from runs;
+
+Number of files trasfered per day by each station:
+
+    SELECT station_name, run_date, COUNT(*) from runs WHERE (run_date >= '2015-02-23' AND run_date <= '2015-03-15') GROUP BY station_name, run_date;

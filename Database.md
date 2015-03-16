@@ -32,6 +32,7 @@ Number of runs since start of Run1:
 Number of good tracks:
 
     SELECT SUM(num_track_events) from runs;
+    SELECT SUM(num_track_events) from runs WHERE run_date >= '2015-02-23';
 
 Number of files transferred per day by each station:
 

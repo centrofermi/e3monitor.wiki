@@ -33,6 +33,10 @@ Number of good tracks:
 
     SELECT SUM(num_track_events) from runs;
 
-Number of files trasfered per day by each station:
+Number of files transferred per day by each station:
 
     SELECT station_name, run_date, COUNT(*) from runs WHERE (run_date >= '2015-02-23' AND run_date <= '2015-03-15') GROUP BY station_name, run_date;
+
+Number of files transferred per day by a specific statio:
+
+    SELECT station_name, run_date, COUNT(*) from runs WHERE (run_date >= '2015-02-23' AND run_date <= '2015-03-16') AND (station_name = 'BOLO-01') GROUP BY station_name, run_date;

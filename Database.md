@@ -18,3 +18,9 @@ Queries:
     SELECT COUNT(*) FROM runs 
         WHERE station_name = 'CAGL-01' 
         AND transfer_timestamp BETWEEN '2015-02-24 00:00:00' AND '2015-02-24 23:59:59';
+
+Summary queries:
+
+Number of runs:
+
+    SELECT COUNT(*) from runs;
